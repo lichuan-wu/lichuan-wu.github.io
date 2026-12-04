@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-11-27'
+  last_updated: '2026-12-04'
 papers:
   4SiVDYkAAAAJ:-LBJnDjEUMIC:
     citations: 32
     title: Coupled regional Earth system modeling in the Baltic Sea region
     year: '2021'
   4SiVDYkAAAAJ:-e1qr6N6M9MC:
-    citations: 10
+    citations: 11
     title: "Optimizing the routing of ship\u2019s tropical cyclone avoidance based on the numerical forecasts"
     year: '2013'
   4SiVDYkAAAAJ:0ju6dEALV5wC:
@@ -18,7 +18,7 @@ papers:
     title: Influence of mesoscale sea surface temperature anomaly on Polar Lows
     year: '2025'
   4SiVDYkAAAAJ:2oMuTuaXnloC:
-    citations: 2
+    citations: 3
     title: "Numerical Weather Prediction Model Coupling\u2014Strategies, Challenges, and Outlook"
     year: '2026'
   4SiVDYkAAAAJ:3xcwCnWquLEC:
@@ -322,6 +322,6 @@ papers:
     title: 'Moisture sources throughout the life cycle of an atmospheric river: Storm Dennis case study'
     year: '2025'
   4SiVDYkAAAAJ:zZdEpRDacf4C:
-    citations: 55
+    citations: 56
     title: "Swell impact on wind stress and atmospheric mixing in a regional coupled atmosphere\u2010wave model"
     year: '2016'
