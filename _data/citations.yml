@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-04'
+  last_updated: '2026-12-18'
 papers:
   4SiVDYkAAAAJ:-LBJnDjEUMIC:
     citations: 32
@@ -26,11 +26,11 @@ papers:
     title: Development of Polar Lows in Future Climate Scenarios over the Barents Sea
     year: '2024'
   4SiVDYkAAAAJ:6LI0FKmQuhEC:
-    citations: 1
+    citations: 3
     title: Anticyclonic Component of Eddy Dipoles Traps Sea Ice Within the Marginal Ice Zone
     year: '2025'
   4SiVDYkAAAAJ:6XuKD3u7GOoC:
-    citations: 70
+    citations: 71
     title: A sampling method for calculating regional ship emission inventories
     year: '2020'
   4SiVDYkAAAAJ:6biGW3np0psC:
@@ -38,7 +38,7 @@ papers:
     title: Green routing design in short seas
     year: '2017'
   4SiVDYkAAAAJ:6daZS1cS2l8C:
-    citations: 10
+    citations: 11
     title: "Spatial patterns of short\u2010term extreme precipitation and their causes"
     year: '2024'
   4SiVDYkAAAAJ:7iKzEIWBYlQC:
@@ -46,7 +46,7 @@ papers:
     title: Ocean surface waves impact on global air-sea CO2 flux
     year: '2025'
   4SiVDYkAAAAJ:CQrscp367IIC:
-    citations: 12
+    citations: 13
     title: Mapping coastal upwelling in the Baltic Sea from 2002 to 2020 using remote sensing data
     year: '2022'
   4SiVDYkAAAAJ:CRQ797xmLJIC:
@@ -54,11 +54,11 @@ papers:
     title: "\u6D59\u6C5F\u7701\u6C34\u8DEF\u53F0\u98CE\u707E\u5BB3\u65F6\u7A7A\u5206\u5E03\u7279\u5F81\u5206\u6790"
     year: '2012'
   4SiVDYkAAAAJ:ChsjQIg5EFEC:
-    citations: 66
+    citations: 69
     title: A sensitivity study of the WRF model in offshore wind modeling over the Baltic Sea
     year: '2021'
   4SiVDYkAAAAJ:CxegcQ4u50YC:
-    citations: 36
+    citations: 37
     title: "Using land-based stations for air\u2013sea interaction studies"
     year: '2020'
   4SiVDYkAAAAJ:DnwG-TGCLFkC:
@@ -110,7 +110,7 @@ papers:
     title: Air-Sea Interaction and Oceanic Extremes
     year: '2024'
   4SiVDYkAAAAJ:M9BB6krhjY8C:
-    citations: 13
+    citations: 15
     title: Future changes in compound explosive cyclones and atmospheric rivers in the North Atlantic
     year: '2025'
   4SiVDYkAAAAJ:MZHH0dlIDt0C:
@@ -158,7 +158,7 @@ papers:
     title: "\u5317\u592A\u5E73\u6D0B\u5927\u6D0B\u822A\u8DEF\u7684\u98CE\u573A\u6C14\u5019\u53D8\u5316\u7279\u5F81"
     year: '2014'
   4SiVDYkAAAAJ:SVv6S0jguFwC:
-    citations: 9
+    citations: 10
     title: "Impact of sea spray\u2010mediated heat fluxes on polar low development"
     year: '2024'
   4SiVDYkAAAAJ:T64LSalLz9oC:
@@ -202,11 +202,11 @@ papers:
     title: Vertical Profiles of Wave-Coherent Momentum Flux and Velocity Variances in the Marine Atmospheric Boundary Layer
     year: '2018'
   4SiVDYkAAAAJ:ZjmTu7HDCaEC:
-    citations: 50
+    citations: 51
     title: The impact of waves and sea spray on modelling storm track and development
     year: '2015'
   4SiVDYkAAAAJ:_oX8UoZSOBoC:
-    citations: 10
+    citations: 11
     title: "Momentum flux balance at the air\u2010sea interface"
     year: '2021'
   4SiVDYkAAAAJ:ahKOoLCzQxcC:
@@ -246,7 +246,7 @@ papers:
     title: 'Life-cycle assessment of ship electrification in the Yangtze River: Environmental and economic trade-offs'
     year: '2025'
   4SiVDYkAAAAJ:ihjKul7GT4YC:
-    citations: 44
+    citations: 45
     title: "Impact of Air\u2013Wave\u2013Sea Coupling on the Simulation of Offshore Wind and Wave Energy Potentials"
     year: '2020'
   4SiVDYkAAAAJ:jKffii5DqX8C:
@@ -266,7 +266,7 @@ papers:
     title: Factors Modulating the Variability of Eddy Kinetic Energy in the Southern Ocean from Idealized Simulations
     year: '2024'
   4SiVDYkAAAAJ:nazVBdFzvK0C:
-    citations: 79
+    citations: 80
     title: "Ocean\u2010wave\u2010atmosphere interaction processes in a fully coupled modelling system"
     year: '2019'
   4SiVDYkAAAAJ:oFWWKr2Zb18C:
@@ -282,7 +282,7 @@ papers:
     title: Surface Wave Impact When Simulating Midlatitude Storm Development
     year: '2017'
   4SiVDYkAAAAJ:q736b1r0g6UC:
-    citations: 10
+    citations: 11
     title: "Atmospheric fronts shaping the (sub) mesoscale SST\u2010wind coupling over the Southern Ocean: Observational case"
     year: '2024'
   4SiVDYkAAAAJ:qfTKKVVEecAC:
@@ -322,6 +322,6 @@ papers:
     title: 'Moisture sources throughout the life cycle of an atmospheric river: Storm Dennis case study'
     year: '2025'
   4SiVDYkAAAAJ:zZdEpRDacf4C:
-    citations: 56
+    citations: 57
     title: "Swell impact on wind stress and atmospheric mixing in a regional coupled atmosphere\u2010wave model"
     year: '2016'
