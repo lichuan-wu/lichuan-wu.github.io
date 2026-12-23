@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-18'
+  last_updated: '2026-12-23'
 papers:
   4SiVDYkAAAAJ:-LBJnDjEUMIC:
     citations: 32
@@ -18,7 +18,7 @@ papers:
     title: Influence of mesoscale sea surface temperature anomaly on Polar Lows
     year: '2025'
   4SiVDYkAAAAJ:2oMuTuaXnloC:
-    citations: 3
+    citations: 4
     title: "Numerical Weather Prediction Model Coupling\u2014Strategies, Challenges, and Outlook"
     year: '2026'
   4SiVDYkAAAAJ:3xcwCnWquLEC:
@@ -62,7 +62,7 @@ papers:
     title: "Using land-based stations for air\u2013sea interaction studies"
     year: '2020'
   4SiVDYkAAAAJ:DnwG-TGCLFkC:
-    citations: 3
+    citations: 4
     title: Identification and detection of high NOx emitting inland ships using multi-source shore-based monitoring data
     year: '2024'
   4SiVDYkAAAAJ:EpUiTTZsFn8C:
@@ -86,7 +86,7 @@ papers:
     title: Convective snow bands over the Baltic Sea in an ensemble of regional climate scenarios
     year: Unknown Year
   4SiVDYkAAAAJ:GjQuYujAsN4C:
-    citations: 9
+    citations: 10
     title: Optimal site selection for the remote-monitoring sulfur content of ship fuels in ports
     year: '2022'
   4SiVDYkAAAAJ:IjbvboqL_eAC:
@@ -130,7 +130,7 @@ papers:
     title: "Impact of wave breaking on upper\u2010ocean turbulence"
     year: '2017'
   4SiVDYkAAAAJ:OJBCU0UFcNkC:
-    citations: 27
+    citations: 28
     title: 'Remote detection sulfur content in fuel oil used by ships in emission control areas: A case study of the Yantian model in Shenzhen'
     year: '2021'
   4SiVDYkAAAAJ:OjREftYh6kAC:
@@ -222,7 +222,7 @@ papers:
     title: Safe-economical route model of a ship to avoid tropical cyclones using dynamic forecast environment
     year: '2014'
   4SiVDYkAAAAJ:bjlTY1bLvvcC:
-    citations: 34
+    citations: 35
     title: Effect of atmosphere-wave-ocean/ice interactions on a polar low simulation over the Barents Sea
     year: '2021'
   4SiVDYkAAAAJ:btULBOGQ_gcC:
